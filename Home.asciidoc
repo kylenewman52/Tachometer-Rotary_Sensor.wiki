@@ -9,3 +9,5 @@ I used the number of interrupts from the sensor to calculate the rpm of the whee
 
 Here is a link to a video of the project working on the Arduino:
 https://youtube.com/shorts/01DqNSuCQDw?feature=share[Video Link]
+
+Read the README.txt file before using the code.
