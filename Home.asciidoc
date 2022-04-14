@@ -1,0 +1,11 @@
+# Welcome to the Tachometer-Rotary_Sensor wiki!
+
+For this project, I interfaced a rotary encoder on an Arduino Uno board. 
+
+The rotary encoder I used was found here on amazon: 
+https://www.amazon.com/DAOKI-Measuring-Optocoupler-Interrupter-Detection/dp/B081W4KMHC/ref=sr_1_6?crid=2CW043X4XG4ZA&keywords=rotary+encoder+h206&qid=1649961778&sprefix=rotary+encoder+h206%2Caps%2C59&sr=8[Amazon link]
+
+I used the number of interrupts from the sensor to calculate the rpm of the wheel and display the rpm on the LCD display.
+
+Here is a link to a video of the project working on the Arduino:
+https://youtube.com/shorts/01DqNSuCQDw?feature=share[Video Link]
